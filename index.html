@@ -1,0 +1,486 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Eduarda</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+        <div class="container">
+
+            <a class="navbar-brand" href="#home">
+                <span class="logo-detalhe">M</span>
+                Maria<span class="ponto">.</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuNavbar"
+                aria-controls="menuNavbar"
+                aria-expanded="false"
+                aria-label="Abrir menu">
+
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuNavbar">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">
+                            <i class="fa-solid fa-house"></i>
+                            Início
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre">
+                            <i class="fa-solid fa-user"></i>
+                            Sobre mim
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experiencia">
+                            <i class="fa-solid fa-code"></i>
+                            Experiências
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato">
+                            <i class="fa-solid fa-envelope"></i>
+                            Contatos
+                        </a>
+                    </li>
+
+                    <li class="nav-item ms-lg-2">
+                        <button id="botaoTema" class="botao-tema" type="button">
+                            <i id="iconeTema" class="fa-solid fa-moon"></i>
+                            <span id="textoBotao">Modo escuro</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+    <main>
+
+        
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-conteudo">
+                    <span class="subtitulo">
+                        <i class="fa-solid fa-star"></i>
+                        Bem-vindo(a) ao meu espaço
+                    </span>
+
+                    <h1>
+                        Olá, eu sou a <span>Maria</span>
+                    </h1>
+
+                    <h2>
+                        Estudante de Ciência da Computação
+                    </h2>
+
+                    <p>
+                        Explorando a tecnologia, desenvolvendo ideias e construindo
+                        novos caminhos através da programação.
+                    </p>
+
+                    <div class="hero-botoes">
+
+                        <a href="#projetos" class="btn-principal">
+                            Conheça meus projetos
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                        <a href="#sobre" class="btn-secundario">
+                            Sobre mim
+                        </a>
+
+                    </div>
+
+                    <div class="hero-detalhe">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+        <section id="sobre" class="secao">
+
+            <div class="container">
+                <div class="titulo-secao">
+                    <span class="etiqueta">Conheça um pouco</span>
+                    <h2>Sobre <span>mim</span></h2>
+                </div>
+
+<div id="carouselStackedIndicators" class="carousel slide">
+  <div class="carousel-inner rounded-5">
+    <div class="carousel-item active">
+      <img src="img/img.perfil1.webp" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="img/img.perfil2.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="img/img.perfil3.webp" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <div class="d-flex justify-content-between align-items-center">
+    <div>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide="prev">
+        <span class="carousel-icon-prev" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide="next">
+        <span class="carousel-icon-next" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+  </div>
+</div>
+
+                <div class="sobre-card">
+
+                    <div class="sobre-icone">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+
+                    <div>
+                        <h3>Aprendendo, criando e evoluindo.</h3>
+
+                        <p>
+                            Sou estudante de Ciência da Computação e estou construindo
+                            minha jornada no mundo da tecnologia. Tenho interesse em
+                            programação, desenvolvimento web, banco de dados e novas
+                            possibilidades que a computação pode oferecer.
+                        </p>
+
+                        <p>
+                            Este portfólio é um espaço para apresentar minhas experiências,
+                            registrar meu aprendizado e compartilhar minha evolução.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    
+        
+
+<section id="experiencia" class="secao projetos-secao">
+
+    <div class="container">
+
+        <div class="titulo-secao">
+            <span class="etiqueta">Minha trajetória</span>
+
+            <h2>Minhas <span>experiências</span></h2>
+
+            <p>Conhecendo, aprendendo e construindo minha trajetória.</p>
+        </div>
+
+        <!-- LINHA DO TEMPO -->
+        <div class="linha-do-tempo">
+
+            <div class="timeline-item">
+                <div class="timeline-ponto"></div>
+
+                <div class="timeline-card">
+                    <span class="timeline-ano">2025</span>
+
+                    <h3>Conclusão do Ensino Médio</h3>
+
+                    <p>
+                        Eu finalizei o ensino médio com uma ideia bem clara na cabeça
+                        de seguir para área de computação, esse sendo o início de uma nova etapa
+                        acadêmica onde procurava explorarar as formas de alcançar uma faculdade
+                        de tecnologia.
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-ponto"></div>
+
+                <div class="timeline-card">
+                    <span class="timeline-ano">2026</span>
+
+                    <h3>Início da Ciência da Computação</h3>
+
+                    <p>
+                        Esse foi início da minha graduação em Ciência da Computação,
+                        desenvolvendo conhecimentos em lógica, programação,
+                        banco de dados e tecnologia.
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-ponto"></div>
+
+                <div class="timeline-card">
+                    <span class="timeline-ano">2026 — Atualmente</span>
+
+                    <h3>Projetos e aprendizado</h3>
+
+                    <p>
+                        Desenvolvimento de projetos acadêmicos e pessoais,
+                        colocando em prática os conhecimentos adquiridos
+                        e explorando novas ferramentas.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- PROJETOS -->
+        <div class="titulo-secao titulo-projetos">
+
+            <span class="etiqueta">Projetos desenvolvidos</span>
+
+            <h2>Algumas de minhas <span>criações</span></h2>
+
+            <p>Projetos que representam um pouco do que venho aprendendo mais especificamente no Front-end.</p>
+
+        </div>
+
+
+        <div id="carrosselExperiencias" class="carousel slide experiencia-carousel">
+
+            <div class="carousel-indicators">
+
+                <button type="button"
+                    data-bs-target="#carrosselExperiencias"
+                    data-bs-slide-to="0"
+                    class="active"
+                    aria-current="true"
+                    aria-label="Projeto 1">
+                </button>
+
+                <button type="button"
+                    data-bs-target="#carrosselExperiencias"
+                    data-bs-slide-to="1"
+                    aria-label="Projeto 2">
+                </button>
+
+            </div>
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+
+                    <div class="projeto-slide">
+
+                        <div class="projeto-imagem">
+                            <img src="img/haras1.png"
+                                alt="Projeto de site Haras Ladymarry">
+                        </div>
+
+                        <div class="projeto-imagem">
+                            <img src="img/haras2.png"
+                                alt="Projeto de site Haras Ladymarry">
+                        </div>
+
+
+                        <div class="projeto-info">
+
+                            <span class="projeto-categoria">
+                                Primeiro desenvolvimento Web
+                            </span>
+
+                            <h3>Haras Ladymarry</h3>
+
+                            <p>
+                                Esse projeto foi desenvolvido como um site extremamente simples d;e
+                                apresentação de um haras, explorando identidade
+                                visual, organização de conteúdo e estrutura
+                                de páginas utilizando HTML e CSS. Minha primeira tentativa e experiência
+                                com o VSCode e Front-end em si.
+                            </p>
+
+                            <div class="projeto-tecnologias">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>Bootstrap</span>
+                            </div>
+
+                            <a href="#" class="btn-principal">
+                                Visualizar projeto
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="carousel-item">
+
+                    <div class="projeto-slide">
+
+                        <div class="projeto-imagem">
+                            <img src="img/omg1.png"
+                                alt="Projeto OMG Dia Internacional da Música">
+                        </div>
+
+                        <div class="projeto-imagem">
+                            <img src="img/omg2.png"
+                                alt="Projeto OMG Dia Internacional da Música">
+                        </div>
+
+                        <div class="projeto-info">
+
+                            <span class="projeto-categoria">
+                                Segundo Desenvolvimento Web
+                            </span>
+
+                            <h3>OMG! Dia Internacional da Música</h3>
+
+                            <p>
+                                Esse site foi desenvolvido utilizando Bootstrap,
+                                explorando componentes como navbar, cards,
+                                accordion e carousel, além de organização
+                                de conteúdo e elementos visuais. Ele foi um pouco mais
+                                trabalhado e pensado em comparação ao último.
+                            </p>
+
+                            <div class="projeto-tecnologias">
+                                <span>HTML</span>
+                                <span>Bootstrap</span>
+                                <span>Font Awesome</span>
+                            </div>
+
+                            <a href="#" class="btn-principal">
+                                Visualizar projeto
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- BOTÃO ANTERIOR -->
+            <button class="carousel-control-prev"
+                type="button"
+                data-bs-target="#carrosselExperiencias"
+                data-bs-slide="prev">
+
+                <span class="carousel-control-prev-icon"
+                    aria-hidden="true"></span>
+
+                <span class="visually-hidden">Anterior</span>
+
+            </button>
+
+
+            <!-- BOTÃO PRÓXIMO -->
+            <button class="carousel-control-next"
+                type="button"
+                data-bs-target="#carrosselExperiencias"
+                data-bs-slide="next">
+
+                <span class="carousel-control-next-icon"
+                    aria-hidden="true"></span>
+
+                <span class="visually-hidden">Próximo</span>
+
+            </button>
+        </div>
+    </div>
+</section>
+
+
+
+        <section id="contato" class="secao">
+            <div class="container">
+
+                <div class="titulo-secao">
+                    <span class="etiqueta">Vamos nos conectar?</span>
+                    <h2>Meus <span>contatos</span></h2>
+                </div>
+
+                <div class="contato-card">
+
+                    <p>
+                        Você pode me encontrar através das minhas redes
+                        e acompanhar meus projetos.
+                    </p>
+
+                    <div class="contato-links">
+
+                        <a href="https://github.com/MistyEsc07"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            <i class="fa-brands fa-github"></i>
+                            GitHub
+                        </a>
+
+                        <a href="https://linkedin.com/in/maria-eduarda-escobar-cipriano-061220400"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            <i class="fa-brands fa-linkedin"></i>
+                            LinkedIn
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+
+        <div class="container">
+            <p>
+                Desenvolvido por <span>Eduarda</span>
+                <i class="fa-solid fa-heart"></i>
+            </p>
+
+            <p class="rodape-final">
+                Aprendendo e conhecendo um pouco mais sobre tecnologia.
+            </p>
+        </div>
+
+    </footer>
+
+    <!-- Cursor personalizado -->
+    <div id="cursor"></div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript próprio -->
+    <script src="script.js"></script>
+
+</body>
+</html>
